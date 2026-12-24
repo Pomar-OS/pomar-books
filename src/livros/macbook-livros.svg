@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Livros: livro aberto claro sobre fundo âmbar, com uma fita verde de marcador (desenho próprio do Pomar OS) -->
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb340"/><stop offset="1" stop-color="#f07a12"/></linearGradient>
+    <linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3ede4"/></linearGradient>
+    <filter id="s" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-opacity="0.25"/></filter>
+  </defs>
+  <rect x="10" y="10" width="108" height="108" rx="26" fill="url(#f)" filter="url(#s)"/>
+  <path d="M64 42 C54 35 40 34 28 37 L28 88 C40 85 54 86 64 93 Z" fill="url(#p)"/>
+  <path d="M64 42 C74 35 88 34 100 37 L100 88 C88 85 74 86 64 93 Z" fill="url(#p)"/>
+  <path d="M64 42 L64 93" stroke="#e4d6c2" stroke-width="2"/>
+  <g stroke="#e8ddcf" stroke-width="2.2" stroke-linecap="round">
+    <line x1="36" y1="50" x2="56" y2="48"/><line x1="36" y1="59" x2="56" y2="57.5"/><line x1="36" y1="68" x2="56" y2="67"/>
+    <line x1="72" y1="48" x2="92" y2="50"/><line x1="72" y1="57.5" x2="92" y2="59"/>
+  </g>
+  <path d="M80 36 L80 60 L85 55 L90 60 L90 35 Z" fill="#3fae5a"/>
+</svg>

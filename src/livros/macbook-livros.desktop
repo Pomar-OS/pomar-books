@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+X-Pomar-Nome=livros
+X-Pomar-Name[en]={livros.en}
+Name=Livros
+GenericName=Leitor de Livros
+Comment=Leia livros EPUB e PDF com destaques, notas e marcadores
+Exec=macbook-livros %F
+Icon=macbook-livros
+Terminal=false
+Categories=Office;Viewer;Literature;Qt;
+Keywords=livros;livro;ebook;epub;pdf;leitor;leitura;biblioteca;books;ibooks;
+MimeType=application/epub+zip;application/pdf;
+StartupWMClass=macbook-livros
+StartupNotify=true
