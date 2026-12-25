@@ -2642,7 +2642,7 @@ class JanelaLeitor(QMainWindow):
         m.addSeparator()
         acao(m, 'Fechar', 'Ctrl+W', self.close)
         m = b.addMenu('Editar')
-        acao(m, 'Copiar', 'Ctrl+C', self.copiar)
+        acao(m, 'Copiar', 'Ctrl+C', self.copiar, teclas=('Ctrl+Insert',))
         m.addSeparator()
         acao(m, 'Buscar no Livro…', 'Ctrl+F', lambda: self.abrir_busca(), 'buscar')
         m = b.addMenu('Visualizar')
